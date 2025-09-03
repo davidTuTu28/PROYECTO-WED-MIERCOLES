@@ -1,0 +1,108 @@
+:root {
+    --main-color: #e50914; 
+    --accent-color: #ff4757;
+    --body-bg: #0d0d0d;
+    --box-bg: rgba(20, 20, 20, 0.95);
+    --text-color: #ffffff;
+
+    --nav-height: 60px;
+    --space-top: 30px;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url(../images/Login.jpg) no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.login-box {
+    width: 400px;
+    padding: 40px;
+    background: var(--box-bg);
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.login-box h2 {
+    margin: 0 0 30px;
+    color: var(--main-color);
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+
+.login-box .user-box {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.login-box .user-box input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    color: #fff;
+    border: 2px solid transparent;
+    border-bottom: 2px solid #555;
+    outline: none;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.login-box .user-box input:focus {
+    border-bottom: 2px solid var(--main-color);
+}
+
+.login-box .user-box label {
+    position: absolute;
+    top: 12px;
+    left: 0;
+    color: #aaa;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+.login-box .user-box input:focus ~ label,
+.login-box .user-box input:valid ~ label {
+    top: -15px;
+    font-size: 12px;
+    color: var(--main-color);
+}
+
+
+.login-box form a {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    color: #fff;
+    background: var(--main-color);
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(229, 9, 20, 0.4);
+}
+
+.login-box form a:hover {
+    background: var(--accent-color);
+    box-shadow: 0 6px 20px rgba(255, 71, 87, 0.6);
+    transform: translateY(-2px);
+}
